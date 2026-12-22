@@ -6,7 +6,6 @@ I work across the model lifecycle: **training, fine-tuning, alignment, evaluatio
 
 - **B.S. Computer Science @ San Jose State University** — Expected May 2027
 - **Researcher @ SJSU** — researching adversarial neural networks for cryptography under Prof. Mark Stamp
-- **AI Engineer Intern @ Routes Technologies** — building LLM-powered systems, recommendation models, ML pipelines, and Azure ML deployments
 - Previously **Deep Learning Engineer Intern @ A10 Networks — AI Firewall Team**, where I worked on **TrooperViz**, a multimodal guardrail for text, image-text, multilingual, and multi-turn safety evaluation
 - **Returning to A10 Networks as a Senior ML Engineer — AI Safety & Evaluation**
 - Interested in **LLM/VLM safety, alignment, model architecture, inference, agents, and evaluation**
